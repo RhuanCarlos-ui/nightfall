@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#07080a">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="NIGHTFALL — sistema pessoal de evolução. Dados apenas neste aparelho.">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="NIGHTFALL">
+<title>NIGHTFALL</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="mhead">
+  <div class="brand"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M2.5 16.5h19" stroke="#b89a5e"/><path d="M6.5 16.5a5.5 5.5 0 0111 0" stroke="#e6ebf0"/><path d="M5 20h14" stroke="#30353c"/></svg>NIGHTFALL</div>
+  <span class="savest" id="savest"></span>
+  <button class="iconbtn" data-go="configuracoes" aria-label="Configurações"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg></button>
+</header>
+<nav class="side" id="nav" aria-label="Módulos">
+  <div class="brand"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M2.5 16.5h19" stroke="#b89a5e"/><path d="M6.5 16.5a5.5 5.5 0 0111 0" stroke="#e6ebf0"/><path d="M5 20h14" stroke="#30353c"/></svg>NIGHTFALL</div>
+  <button data-go="command"><span class="code">01</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5"/><path d="M12 1.5v4M12 18.5v4M1.5 12h4M18.5 12h4"/></svg><span>Command</span></button>
+  <button data-go="diario"><span class="code">02</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 7l2.4 2.4L11 5M4 15.5l2.4 2.4L11 13.5M14 8h6M14 16.5h6"/></svg><span>Daily Log</span></button>
+  <button data-go="debrief"><span class="code">03</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7M9 7h3"/></svg><span>Debrief</span></button>
+  <button data-go="inteligencia"><span class="code">04</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 20h18"/><path d="M5 16l4.5-5 3.5 3 6-7"/><circle cx="19" cy="7" r="1.2"/></svg><span class="lg">Intelligence</span><span class="sm">Intel</span></button>
+  <button data-go="evolucao"><span class="code">05</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></svg><span>Evolution</span></button>
+  <button data-go="codigo"><span class="code">06</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l7.5 3v5.5c0 4.8-3.3 8.3-7.5 9.5-4.2-1.2-7.5-4.7-7.5-9.5V6z"/><path d="M9 12l2 2 4-4"/></svg><span>Code</span></button>
+  <div class="foot"><button class="cfg" data-go="configuracoes"><span class="code"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg><span>Configurações</span></button>
+  <p class="small faint" style="padding:8px 12px 0;margin:0" id="sideSave"></p></div>
+</nav>
+<main id="main"><div class="loading">Abrindo seus registros…</div></main>
+<div id="layer"></div>
+<noscript><p style="padding:20px">O NIGHTFALL precisa de JavaScript ativado.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
