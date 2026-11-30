@@ -88,3 +88,24 @@ Script automatizado percorreu **7 telas × 8 tamanhos** (320×640, 360×740, 390
 | Firefox e Edge | Firefox indisponível (download bloqueado); Edge usa o mesmo motor do Chrome | — |
 | Notificação com o app totalmente fechado | Depende do sistema e do navegador; não há servidor de push (por decisão de projeto) | Notificação pelo service worker testada; alternativa garantida via calendário (.ics) |
 | Instalação de fato (clicar em “Instalar”) | Navegador automatizado não conclui o diálogo de instalação | Chrome confirmou 0 erros de instalabilidade (desktop e Android) |
+
+## Publicação no GitHub Pages (30/11/2026)
+
+Endereço: https://rhuancarlos-ui.github.io/nightfall/
+
+| Verificação | Onde | Resultado |
+|---|---|:---:|
+| Varredura de senhas, tokens, chaves, e-mails e caminhos locais nos arquivos publicados | Repositório | ✅ nada encontrado |
+| Site servido por HTTPS, contexto seguro, HTTPS obrigatório no GitHub Pages | Navegador real (desktop) | ✅ |
+| 12 arquivos publicados idênticos (SHA-256) aos testados, com tipos de conteúdo corretos | Navegador real | ✅ |
+| Service worker ativo no escopo `/nightfall/`, 13 arquivos guardados para uso offline | Navegador real | ✅ |
+| 7 módulos abrem; registro, observação, debrief e meta criados; cálculo do dia correto (50%) | Navegador real | ✅ |
+| Dados preservados após recarregar | Navegador real | ✅ |
+| Toda a rede só para `rhuancarlos-ui.github.io`; nenhuma requisição além de GET dos arquivos do app | Navegador real | ✅ |
+| Tentativa de enviar dados a outro site bloqueada pela política de segurança (CSP) | Navegador real | ✅ |
+| Dados só no IndexedDB `nightfall`; sem cookies; diário temporário vazio | Navegador real | ✅ |
+| Layout no modo celular (375 px, user-agent Android): sem rolagem lateral, barra inferior íntegra | Navegador real (emulação) | ✅ |
+| Mesma estrutura `/nightfall/`: instalável, 7 módulos offline, registro sem internet — Desktop, Pixel 7, Galaxy S9+, iPhone 13 e iPhone SE (emulados) | Chrome automatizado | ✅ |
+| Dados de teste removidos do navegador usado no teste | Navegador real | ✅ |
+
+Não verificável aqui: instalação em aparelho físico Android/iPhone e Safari real (WebKit indisponível). Os critérios de instalação do Chrome não apontaram nenhum erro, e o app tem as tags e o ícone que o iPhone usa para “Adicionar à Tela de Início”.
